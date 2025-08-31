@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Planora - Travel Planner</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header>Planora</header>
+
+    <main>
+      <section id="searchBar">
+        <input
+          type="text"
+          id="searchInput"
+          placeholder="Search destinations (e.g., Paris, beach vacation)"
+          aria-label="Search destinations"
+        />
+        <button id="searchBtn" aria-label="Search">Search</button>
+      </section>
+      <section
+        id="destinationsList"
+        aria-live="polite"
+        aria-label="List of destinations"
+      >
+        <p>Enter a search term and click Search to find destinations.</p>
+      </section>
+      <section
+        id="detailsView"
+        aria-live="polite"
+        aria-label="Destination details"
+      >
+        <h2>Destination Details</h2>
+        <p>Select a destination to see details here.</p>
+      </section>
+      <section id="itinerary" aria-label="Travel itinerary">
+        <h2>Your Itinerary</h2>
+        <p>No items added yet.</p>
+      </section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
